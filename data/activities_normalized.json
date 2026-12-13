@@ -5536,5 +5536,18 @@
     "start_date_local": "2026-12-09T20:05:23",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 21419.669921875,
+    "elevation_gain": 191.0,
+    "id": "25383927271",
+    "moving_time": 6823.0,
+    "name": "Stockholm - Long Run",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-13T13:43:52",
+    "type": "Run",
+    "year": 2026
   }
 ]
