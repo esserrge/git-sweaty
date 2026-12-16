@@ -5562,5 +5562,18 @@
     "start_date_local": "2026-12-14T16:03:47",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 8820.349609375,
+    "elevation_gain": 81.0,
+    "id": "25404862672",
+    "moving_time": 2876.5260009765625,
+    "name": "Stockholm - Base",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-15T16:42:04",
+    "type": "Run",
+    "year": 2026
   }
 ]
