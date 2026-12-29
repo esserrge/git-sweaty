@@ -3037,6 +3037,27 @@
       "subtype": "running",
       "type": "Run",
       "year": 2026
+    },
+    {
+      "date": "2026-12-29",
+      "hour": 13,
+      "subtype": "running",
+      "type": "Run",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-29",
+      "hour": 14,
+      "subtype": "running",
+      "type": "Run",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-29",
+      "hour": 14,
+      "subtype": "running",
+      "type": "Run",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -6463,6 +6484,17 @@
           "distance": 10518.1298828125,
           "elevation_gain": 100.0,
           "moving_time": 3267.0
+        },
+        "2026-12-29": {
+          "activity_ids": [
+            "25544581578",
+            "25544582938",
+            "25544583807"
+          ],
+          "count": 3,
+          "distance": 13804.85986328125,
+          "elevation_gain": 216.0,
+          "moving_time": 4544.0
         }
       },
       "Swim": {
@@ -6717,7 +6749,7 @@
       }
     }
   },
-  "generated_at": "2026-12-28T15:01:16.548324+00:00",
+  "generated_at": "2026-12-29T15:01:07.592112+00:00",
   "other_bucket": "OtherSports",
   "repo": "esserrge/git-sweaty",
   "source": "garmin",

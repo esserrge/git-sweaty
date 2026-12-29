@@ -5640,5 +5640,44 @@
     "start_date_local": "2026-12-28T13:55:36",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 2344.14990234375,
+    "elevation_gain": 46.0,
+    "id": "25544581578",
+    "moving_time": 770.0,
+    "name": "Stockholm Running",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-29T13:54:34",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 8529.0,
+    "elevation_gain": 146.0,
+    "id": "25544582938",
+    "moving_time": 2843.0,
+    "name": "Stockholm - Sprint",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-29T14:09:32",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 2931.7099609375,
+    "elevation_gain": 24.0,
+    "id": "25544583807",
+    "moving_time": 931.0,
+    "name": "Stockholm Running",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-29T14:58:21",
+    "type": "Run",
+    "year": 2026
   }
 ]
